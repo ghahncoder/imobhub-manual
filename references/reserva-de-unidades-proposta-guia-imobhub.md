@@ -100,7 +100,7 @@ configurado.
 Confirme
 Pronto: a unidade é reservada e o sistema gera a Proposta #código.
 
-⚡ Reservou = proposta criada
+Reservou = proposta criada
 A reserva é o atalho que transforma “unidade disponível” em proposta num passo só. Não precisa
 cadastrar a proposta à parte.
 
@@ -142,6 +142,6 @@ Veja também Propostas › Vendas e Proponentes na Central de Ajuda.
 
 Guia do corretor — Reserva → Proposta
 
-📚 Central de Ajuda
+Central de Ajuda
 
 imobHUB · by Terprise
