@@ -113,14 +113,11 @@ PROPOSTAS · RESERVA DE UNIDADES
 PA R A T I R A R D E L E T R A
 
 Dicas rápidas.
-🏢
 
 Empreendimento primeiro
 
 É o filtro inicial e obrigatório — é ele que
 destrava Bloco, Unidade e Status.
-
-🧑‍💼
 
 Proponente certo
 
@@ -128,14 +125,10 @@ Confira nome e CPF/CNPJ. O sistema avisa
 duplicidade — crie o cadastro correto e evite
 retrabalho.
 
-🔗
-
 Lead automático
 
 Sem lead vinculado e com status configurado, o
 sistema gera um lead sozinho. Nada se perde.
-
-📋
 
 Depois, gerencie
 
